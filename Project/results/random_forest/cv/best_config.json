@@ -1,0 +1,71 @@
+{
+  "model": "RandomForest",
+  "selection": "lowest mean CV MAE",
+  "target": "log",
+  "feature_set": "time",
+  "max_features": 0.5,
+  "min_samples_leaf": 1,
+  "cv_mae": 77.18527908564315,
+  "cv_mae_sd": 4.777657618205155,
+  "cv_rmse": 171.81486338694904,
+  "cv_mae_short": 91.03819917418457,
+  "best_per_target_featureset": [
+    {
+      "target": "log",
+      "feature_set": "time",
+      "max_features": 0.5,
+      "min_samples_leaf": 1.0,
+      "mae": 77.18527908564315,
+      "mae_sd": 4.777657618205155,
+      "rmse": 171.81486338694904,
+      "rmse_sd": 26.468070339297892,
+      "medae": 36.14963561238172,
+      "r2": 0.666314096510281,
+      "mae_short": 91.03819917418457,
+      "rmse_short": 189.95688145903725
+    },
+    {
+      "target": "log",
+      "feature_set": "base",
+      "max_features": 0.5,
+      "min_samples_leaf": 1.0,
+      "mae": 82.07156779175574,
+      "mae_sd": 4.753956027030999,
+      "rmse": 174.19964606899163,
+      "rmse_sd": 25.132455461711654,
+      "medae": 41.43069430764383,
+      "r2": 0.6563421765120416,
+      "mae_short": 96.3967005828707,
+      "rmse_short": 190.8953326945122
+    },
+    {
+      "target": "raw",
+      "feature_set": "time",
+      "max_features": 0.33,
+      "min_samples_leaf": 1.0,
+      "mae": 82.86955635491874,
+      "mae_sd": 4.650957460546579,
+      "rmse": 172.9968749586679,
+      "rmse_sd": 26.0458404509037,
+      "medae": 43.92971800000004,
+      "r2": 0.6606096475567833,
+      "mae_short": 95.24701638008156,
+      "rmse_short": 191.94048503473277
+    },
+    {
+      "target": "raw",
+      "feature_set": "base",
+      "max_features": 0.33,
+      "min_samples_leaf": 1.0,
+      "mae": 88.00046646246099,
+      "mae_sd": 4.478156451935633,
+      "rmse": 176.25021452408706,
+      "rmse_sd": 25.022920509264015,
+      "medae": 48.83298399999998,
+      "r2": 0.6475774785111424,
+      "mae_short": 100.88046294736297,
+      "rmse_short": 193.85281958567742
+    }
+  ],
+  "cv_median_baseline_mae": 181.2063420949314
+}

@@ -1,0 +1,5 @@
+model,cv_mae,cv_mae_sd,holdout_mae,holdout_rmse,holdout_medae,holdout_mae_short,holdout_rmse_short,holdout_r2
+CatBoost,73.55,4.17,78.12,207.13,35.05,82.52,156.59,0.62
+Random Forest,77.19,4.78,83.89,216.51,37.54,88.39,167.89,0.58
+Ridge,98.23,3.91,102.36,220.56,54.12,112.4,184.3,0.56
+Median baseline,181.21,,190.63,342.27,126.23,191.29,333.34,-0.05

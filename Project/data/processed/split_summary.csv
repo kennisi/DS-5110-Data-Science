@@ -1,0 +1,7 @@
+"split","cv_fold","rows","listings","short_stay_rows"
+"test",,1421,831,949
+"train",1,1156,664,725
+"train",2,1145,664,768
+"train",3,1141,664,745
+"train",4,1175,664,770
+"train",5,1141,664,744

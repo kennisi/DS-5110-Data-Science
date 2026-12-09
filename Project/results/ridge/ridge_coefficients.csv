@@ -1,0 +1,86 @@
+term,coefficient,pct_price_change
+property_type: Room in hotel,0.5442,72.3
+neighborhood: Chinatown,0.4192,52.1
+checkin_month: 06,0.4159,51.6
+beds_missing,-0.3857,-32
+neighborhood: Longwood Medical Area,0.3717,45
+neighborhood: South Boston Waterfront,0.3694,44.7
+room_type: Hotel room,-0.3514,-29.6
+stay_nights,-0.3445,-29.1
+neighborhood: South End,0.3207,37.8
+neighborhood: West Roxbury,0.3104,36.4
+shared_bath,-0.2895,-25.1
+neighborhood: Bay Village,0.2826,32.7
+checkin_month: 08,0.2748,31.6
+neighborhood: Hyde Park,0.2746,31.6
+checkin_month: 04,0.2681,30.7
+neighborhood: Mattapan,0.2654,30.4
+neighborhood: East Boston,-0.2519,-22.3
+neighborhood: Back Bay,0.249,28.3
+room_type: Private room,-0.242,-21.5
+neighborhood: Fenway,0.2389,27
+checkin_month: 07,0.2389,27
+neighborhood: Downtown,0.229,25.7
+property_type: Room in boutique hotel,0.2191,24.5
+property_type: Private room in condo,-0.2066,-18.7
+property_type: Private room in home,-0.1926,-17.5
+neighborhood: South Boston,0.191,21
+checkin_month: 10,0.1835,20.1
+checkin_month: 09,0.18,19.7
+property_type: Private room in serviced apartment,-0.1792,-16.4
+checkin_month: 05,0.1751,19.1
+neighborhood: West End,0.1738,19
+accommodates,0.1725,18.8
+property_type: Private room in rental unit,-0.1553,-14.4
+neighborhood: Roslindale,0.1551,16.8
+latitude,0.1453,15.6
+neighborhood: Charlestown,-0.1426,-13.3
+checkin_month: 12,-0.1363,-12.7
+property_type: Entire loft,-0.1297,-12.2
+amenity_wifi,0.1296,13.8
+bedrooms_missing,-0.1184,-11.2
+amenity_kitchen,0.1178,12.5
+bathrooms_missing,0.1156,12.3
+superhost: TRUE,0.1146,12.1
+property_type: Private room in townhouse,-0.1117,-10.6
+reviews_per_month,-0.1037,-9.8
+property_type: Entire guest suite,-0.1036,-9.8
+amenity_workspace,0.1007,10.6
+neighborhood: Beacon Hill,0.0976,10.3
+snapshot_date: 2026-09-19,0.0957,10
+neighborhood: Roxbury,-0.0954,-9.1
+neighborhood: Jamaica Plain,0.0924,9.7
+checkin_month: 02,-0.0915,-8.7
+bedrooms,0.0912,9.6
+amenity_heating,-0.0887,-8.5
+bathrooms,0.0865,9
+neighborhood: North End,0.0821,8.6
+amenity_dryer,0.0761,7.9
+checkin_month: 11,-0.0663,-6.4
+property_type: Houseboat,0.0656,6.8
+neighborhood: Brighton,-0.0553,-5.4
+host_listings_count,-0.0543,-5.3
+property_type: Entire rental unit,-0.0517,-5
+property_type: Entire serviced apartment,0.0416,4.2
+beds,-0.0396,-3.9
+neighborhood: Mission Hill,-0.0367,-3.6
+lead_days,0.0366,3.7
+review_scores_rating,0.0352,3.6
+neighborhood: Dorchester,-0.0351,-3.5
+amenity_air_conditioning,0.0341,3.5
+checkin_month: 03,0.0301,3.1
+longitude,0.0299,3
+amenity_washer,-0.0289,-2.8
+amenity_free_parking,0.0285,2.9
+superhost: Missing,0.0253,2.6
+host_tenure_years_missing,0.0251,2.5
+host_listings_count_missing,0.025,2.5
+property_type: Entire townhouse,0.0246,2.5
+number_of_reviews,-0.0173,-1.7
+has_reviews,-0.0154,-1.5
+review_scores_rating_missing,0.0121,1.2
+lead_days_missing,0.0115,1.2
+property_type: Entire home,-0.0099,-1
+property_type: Private room in guest suite,-0.0077,-0.8
+property_type: Private room in bed and breakfast,-0.0059,-0.6
+host_tenure_years,9e-4,0.1

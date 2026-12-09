@@ -1,0 +1,73 @@
+listing_id,snapshot_date,split,category,price_usd,stay_nights,quote_total,room_type,property_type,accommodates,bedrooms,bathrooms,number_of_reviews,availability_365,peer_median,x_peer,other_snapshot_price,ratio_other,same_host_same_price,pred_catboost,pred_rf,pred_ridge
+1638409604242884973,2026-09-19,train,implausible,4815.0,1,4815.0,Private room,Room in hotel,2,1.0,1.0,0,150,150.0,32.1,468.0,10.29,1,,,
+1547344505016437892,2026-09-19,train,large_property,4699.67,3,14099.01,Entire home/apt,Entire rental unit,16,10.0,6.0,1,81,576.0,8.16,2468.37,1.9,1,,,
+32302374,2026-09-19,test,large_property,4250.42,60,255025.2,Entire home/apt,Entire townhouse,11,4.0,3.5,21,336,576.0,7.38,3432.0,1.24,1,479.25,516.67,640.53
+1403976415694244973,2026-06-15,train,implausible,3689.38,29,106992.02,Entire home/apt,Entire rental unit,4,1.0,1.0,21,53,327.0,11.28,,,1,,,
+1654593861392112317,2026-06-15,test,implausible,3689.38,29,106992.02,Entire home/apt,Entire rental unit,4,1.0,1.0,3,53,327.0,11.28,,,1,347.82,417.57,167.0
+33638927,2026-06-15,train,large_property,3614.0,3,10842.0,Entire home/apt,Entire home,16,13.0,6.0,13,250,576.0,6.27,2415.0,1.5,1,,,
+1220559061762913883,2026-06-15,train,upscale,3556.67,3,10670.01,Entire home/apt,Entire rental unit,6,3.0,2.5,3,364,431.0,8.25,2414.0,1.47,1,,,
+32302374,2026-06-15,test,large_property,3432.0,1,3432.0,Entire home/apt,Entire townhouse,11,4.0,3.5,13,60,576.0,5.96,4250.42,0.81,1,1524.87,1251.84,1793.2
+17472272,2026-06-15,test,large_property,3110.66,29,90209.14,Entire home/apt,Entire home,14,7.0,4.0,6,88,576.0,5.4,1512.03,2.06,1,870.23,624.28,1073.43
+1287842499954127508,2026-06-15,train,large_property,2988.33,3,8964.99,Entire home/apt,Entire home,10,4.0,3.5,6,31,576.0,5.19,1695.67,1.76,1,,,
+771713680617274753,2026-09-19,train,large_property,2842.0,2,5684.0,Entire home/apt,Entire home,8,4.0,3.5,36,306,576.0,4.93,2339.0,1.22,1,,,
+1145760106825146280,2026-06-15,train,large_property,2660.0,1,2660.0,Hotel room,Room in hotel,16,4.0,4.0,0,351,1003.0,2.65,1337.0,1.99,4,,,
+1145755822770851603,2026-06-15,test,large_property,2660.0,1,2660.0,Hotel room,Room in hotel,16,4.0,4.0,0,348,1003.0,2.65,1337.0,1.99,4,2628.7,2630.58,2114.85
+1145759772640686004,2026-06-15,train,large_property,2660.0,1,2660.0,Hotel room,Room in hotel,16,4.0,4.0,0,351,1003.0,2.65,1337.0,1.99,4,,,
+1145755720477131208,2026-06-15,train,large_property,2660.0,1,2660.0,Hotel room,Room in hotel,16,4.0,4.0,0,348,1003.0,2.65,,,4,,,
+1145766380640568578,2026-06-15,test,large_property,2624.0,1,2624.0,Hotel room,Room in hotel,16,4.0,4.0,0,326,1003.0,2.62,,,2,2628.7,2630.58,2114.85
+1145766208520174151,2026-06-15,train,large_property,2624.0,1,2624.0,Hotel room,Room in hotel,16,4.0,4.0,3,326,1003.0,2.62,1305.0,2.01,2,,,
+1547344505016437892,2026-06-15,train,large_property,2468.37,1,2468.37,Entire home/apt,Entire rental unit,16,10.0,6.0,1,49,576.0,4.29,4699.67,0.53,1,,,
+33638927,2026-09-19,train,large_property,2415.0,2,4830.0,Entire home/apt,Entire home,16,12.0,6.0,13,159,576.0,4.19,3614.0,0.67,1,,,
+1220559061762913883,2026-09-19,train,upscale,2414.0,3,7242.0,Entire home/apt,Entire rental unit,6,3.0,2.5,4,361,431.0,5.6,3556.67,0.68,1,,,
+771713680617274753,2026-06-15,train,large_property,2339.0,3,7017.0,Entire home/apt,Entire home,8,4.0,3.5,31,249,576.0,4.06,2842.0,0.82,1,,,
+861745537838627043,2026-06-15,train,large_property,2245.0,2,4490.0,Entire home/apt,Entire home,13,4.0,2.5,111,324,576.0,3.9,722.6,3.11,1,,,
+1415538215418386690,2026-06-15,test,large_property,2234.0,2,4468.0,Entire home/apt,Entire home,16,10.0,4.5,4,355,576.0,3.88,1641.0,1.36,1,2400.62,1842.55,1866.72
+1067563969205970886,2026-06-15,train,large_property,2217.29,7,15521.03,Entire home/apt,Entire home,8,4.0,3.5,0,263,576.0,3.85,1942.86,1.14,1,,,
+1417512831539206046,2026-06-15,test,large_property,2163.53,30,64905.9,Entire home/apt,Entire condo,16,15.0,7.5,0,310,576.0,3.76,1171.85,1.85,1,725.2,545.45,2251.59
+1156624218560798027,2026-06-15,train,large_property,2112.0,1,2112.0,Entire home/apt,Entire rental unit,10,5.0,2.0,0,286,576.0,3.67,1185.71,1.78,1,,,
+552968006314520018,2026-06-15,train,large_property,2108.0,2,4216.0,Entire home/apt,Entire place,16,8.0,4.0,49,173,576.0,3.66,1127.5,1.87,1,,,
+1145754430067164771,2026-06-15,train,large_property,1995.0,1,1995.0,Hotel room,Room in hotel,12,3.0,3.0,0,351,1003.0,1.99,,,4,,,
+1145759473343417125,2026-06-15,train,large_property,1995.0,1,1995.0,Hotel room,Room in hotel,12,3.0,3.0,0,351,1003.0,1.99,1003.0,1.99,4,,,
+1145759377433974582,2026-06-15,test,large_property,1995.0,1,1995.0,Hotel room,Room in hotel,12,3.0,3.0,5,351,1003.0,1.99,1003.0,1.99,4,1892.59,1878.42,1230.78
+1145754213890236655,2026-06-15,train,large_property,1995.0,1,1995.0,Hotel room,Room in hotel,12,3.0,3.0,2,351,1003.0,1.99,1003.0,1.99,4,,,
+1145765321567553804,2026-06-15,train,large_property,1968.0,1,1968.0,Hotel room,Room in hotel,12,3.0,3.0,1,327,1003.0,1.96,979.0,2.01,2,,,
+1145765015983446489,2026-06-15,train,large_property,1968.0,1,1968.0,Hotel room,Room in hotel,12,3.0,3.0,0,327,1003.0,1.96,979.0,2.01,2,,,
+1067563969205970886,2026-09-19,train,large_property,1942.86,7,13600.02,Entire home/apt,Entire home,8,4.0,3.5,0,263,576.0,3.37,2217.29,0.88,1,,,
+1176976365746800145,2026-09-19,train,large_property,1894.0,2,3788.0,Entire home/apt,Entire home,8,5.0,3.5,3,261,576.0,3.29,1883.0,1.01,1,,,
+1176976365746800145,2026-06-15,train,large_property,1883.0,2,3766.0,Entire home/apt,Entire home,8,5.0,3.5,2,246,576.0,3.27,1894.0,0.99,1,,,
+53702666,2026-09-19,train,large_property,1869.09,1,1869.09,Entire home/apt,Entire home,8,3.0,2.0,160,230,576.0,3.24,1461.0,1.28,1,,,
+53394270,2026-09-19,train,large_property,1822.5,4,7290.0,Entire home/apt,Entire townhouse,6,4.0,4.0,74,256,431.0,4.23,,,1,,,
+909739326283898244,2026-06-15,train,large_property,1796.47,9,16168.23,Entire home/apt,Entire condo,8,3.0,3.0,3,323,576.0,3.12,1454.87,1.23,1,,,
+1701181007551615508,2026-09-19,train,large_property,1782.0,1,1782.0,Entire home/apt,Entire rental unit,14,3.0,3.5,6,284,576.0,3.09,1290.0,1.38,1,,,
+1334940100079511737,2026-06-15,test,large_property,1758.0,1,1758.0,Entire home/apt,Entire home,14,5.0,3.0,12,289,576.0,3.05,1588.33,1.11,1,1135.47,872.65,1660.06
+1208001028282106056,2026-06-15,train,large_property,1712.0,2,3424.0,Entire home/apt,Entire home,8,3.0,2.5,0,334,576.0,2.97,,,1,,,
+1533740720979767340,2026-06-15,train,large_property,1703.5,2,3407.0,Entire home/apt,Entire condo,12,3.0,3.5,11,10,576.0,2.96,1226.0,1.39,1,,,
+1673708229724277064,2026-06-15,train,upscale,1700.0,1,1700.0,Entire home/apt,Entire rental unit,6,3.0,2.0,0,365,431.0,3.94,,,1,,,
+1287842499954127508,2026-09-19,train,large_property,1695.67,3,5087.01,Entire home/apt,Entire home,10,4.0,3.5,10,173,576.0,2.94,2988.33,0.57,1,,,
+1638406961613668043,2026-09-19,test,implausible,1691.0,1,1691.0,Private room,Room in hotel,2,1.0,1.0,0,179,150.0,11.27,896.5,1.89,1,930.31,964.49,573.38
+873911041827061745,2026-06-15,train,upscale,1641.39,3,4924.17,Entire home/apt,Entire rental unit,6,3.0,2.5,29,315,431.0,3.81,1496.33,1.1,1,,,
+1415538215418386690,2026-09-19,test,large_property,1641.0,3,4923.0,Entire home/apt,Entire home,16,10.0,4.5,4,344,576.0,2.85,2234.0,0.73,1,2079.06,2006.63,1578.98
+769614253675332089,2026-09-19,train,large_property,1624.37,29,47106.73,Entire home/apt,Entire townhouse,8,4.0,4.5,6,292,576.0,2.82,1176.5,1.38,1,,,
+1334940100079511737,2026-09-19,test,large_property,1588.33,3,4764.99,Entire home/apt,Entire home,14,5.0,3.0,14,325,576.0,2.76,1758.0,0.9,1,1014.81,804.96,1153.29
+1656704860467491118,2026-06-15,train,large_property,1579.0,3,4737.0,Entire home/apt,Entire rental unit,7,4.0,2.0,2,239,426.33,3.7,927.25,1.7,1,,,
+5203538,2026-09-19,train,upscale,1576.19,5,7880.95,Entire home/apt,Entire townhouse,6,3.0,2.5,56,19,431.0,3.66,1191.4,1.32,1,,,
+1305298199185838831,2026-06-15,train,upscale,1568.83,29,45496.07,Entire home/apt,Entire rental unit,5,2.0,2.0,9,138,381.5,4.11,664.67,2.36,1,,,
+1476228381905125230,2026-09-19,train,upscale,1563.0,1,1563.0,Entire home/apt,Entire rental unit,6,2.0,2.0,9,168,431.0,3.63,1315.0,1.19,1,,,
+1590707398798589307,2026-06-15,train,upscale,1559.67,3,4679.01,Entire home/apt,Entire home,6,3.0,2.5,4,109,431.0,3.62,650.67,2.4,1,,,
+48905210,2026-06-15,train,large_property,1558.0,1,1558.0,Entire home/apt,Entire home,16,5.0,2.0,137,287,576.0,2.7,561.5,2.77,1,,,
+38377602,2026-09-19,test,upscale,1549.0,2,3098.0,Entire home/apt,Entire townhouse,4,2.0,2.5,39,362,327.0,4.74,1254.5,1.23,1,426.17,467.98,324.91
+1733535634614739031,2026-09-19,train,large_property,1541.5,2,3083.0,Entire home/apt,Entire rental unit,16,3.0,3.5,4,51,576.0,2.68,,,1,,,
+1696462879480878415,2026-06-15,train,upscale,1540.67,3,4622.01,Entire home/apt,Entire home,6,2.0,2.0,0,27,431.0,3.57,,,1,,,
+695608646617952363,2026-06-15,test,upscale,1529.0,1,1529.0,Entire home/apt,Entire rental unit,7,3.0,2.0,97,159,426.33,3.59,1042.0,1.47,1,794.37,702.7,669.26
+1810397,2026-09-19,train,upscale,1527.0,5,7635.0,Entire home/apt,Entire condo,6,3.0,2.5,65,256,431.0,3.54,1472.12,1.04,1,,,
+1437707957071908386,2026-06-15,train,large_property,1526.33,2,3052.66,Entire home/apt,Entire home,14,6.0,3.5,45,296,576.0,2.65,875.5,1.74,1,,,
+25770647,2026-09-19,train,upscale,1513.5,2,3027.0,Entire home/apt,Entire loft,4,1.0,1.0,475,58,327.0,4.63,589.99,2.57,1,,,
+1719875089023667774,2026-09-19,test,implausible,1512.69,1,1512.69,Private room,Room in hotel,2,1.0,1.0,0,132,150.0,10.08,,,1,651.02,763.84,389.16
+17472272,2026-09-19,test,large_property,1512.03,29,43848.87,Entire home/apt,Entire home,14,7.0,4.0,6,88,576.0,2.63,3110.66,0.49,1,685.03,482.84,933.05
+1653103918740102942,2026-06-15,train,large_property,1508.0,1,1508.0,Hotel room,Room in hotel,16,4.0,4.0,0,362,1003.0,1.5,1004.0,1.5,2,,,
+1653103917841793795,2026-06-15,train,large_property,1508.0,1,1508.0,Hotel room,Room in hotel,16,4.0,4.0,0,362,1003.0,1.5,1004.0,1.5,2,,,
+873911041827061745,2026-09-19,train,upscale,1496.33,3,4488.99,Entire home/apt,Entire rental unit,6,3.0,2.5,31,287,431.0,3.47,1641.39,0.91,1,,,
+1595787015897908635,2026-09-19,test,implausible,1491.0,1,1491.0,Entire home/apt,Entire condo,2,0.0,1.0,21,154,264.0,5.65,,,1,828.6,860.84,395.71
+994161541022326241,2026-06-15,train,large_property,1484.0,1,1484.0,Entire home/apt,Entire home,15,4.0,3.0,90,82,576.0,2.58,1000.0,1.48,1,,,
+42384526,2026-06-15,train,upscale,1483.67,3,4451.01,Entire home/apt,Entire townhouse,7,3.0,3.5,99,224,426.33,3.48,1188.0,1.25,1,,,
+1810397,2026-06-15,train,upscale,1472.12,5,7360.6,Entire home/apt,Entire condo,6,3.0,2.5,63,242,431.0,3.42,1527.0,0.96,1,,,

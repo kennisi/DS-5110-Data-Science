@@ -1,0 +1,2 @@
+model,target,feature_set,lambda,predictors,rare_level_threshold,tuning
+Ridge,log,time,1.479e-4,85,10,60 lambda values x 5 grouped folds

@@ -1,0 +1,13 @@
+statistic,value
+priced_observations,7179.0
+listings,4151.0
+listings_priced_in_both_snapshots,3028.0
+share_quotes_28_nights_or_more,0.3379
+share_quote_length_equal_to_minimum_nights,0.8923
+share_28plus_quotes_with_monthly_price_item,1.0
+development_median_price,265.775
+development_mean_price,331.1697
+development_p95_price,834.075
+development_max_price,4815.0
+holdout_median_price,269.0
+share_shared_bathroom,0.1997

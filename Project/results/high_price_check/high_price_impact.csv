@@ -1,0 +1,2 @@
+threshold,holdout_rows,holdout_share,share_abs_error,share_squared_error,mae_without,rmse_without
+1463.4464,18,0.0127,0.1766,0.6775,65.1442,118.3723

@@ -1,0 +1,4 @@
+comparison,mae_difference,ci_low,ci_high,share_rows_second_better,n_listings,n_boot
+MAE(Ridge) - MAE(CatBoost),24.245,18.934,29.625,0.676,831,5000
+MAE(Ridge) - MAE(Random Forest),18.477,12.385,24.361,0.646,831,5000
+MAE(Random Forest) - MAE(CatBoost),5.769,3.182,8.444,0.544,831,5000

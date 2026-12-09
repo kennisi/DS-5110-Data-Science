@@ -1,0 +1,5 @@
+comparison,listings,median_pct_change,q25_pct_change,q75_pct_change,share_down_over_10pct,share_up_over_10pct
+All listings in both snapshots,2438,-8.1,-23.9,9.3,47.6,24.1
+Short stay in both,1605,-10,-25.4,6.1,49.9,21
+Long stay in both,787,-3.3,-18.4,26.1,41.8,30.2
+Stay type changed,46,-31.2,-48.2,17.2,65.2,28.3

@@ -1,0 +1,3 @@
+"snapshot_date","source_file","raw_rows","raw_columns","missing_or_unparseable_price","nonpositive_price","missing_id_with_positive_price","priced_rows","missing_nightly_quote_with_price"
+"2026-06-15","boston_listings_2026-06-15.csv.gz",4378,90,685,0,0,3693,0
+"2026-09-19","boston_listings_2026-09-19.csv.gz",4368,90,882,0,0,3486,5
